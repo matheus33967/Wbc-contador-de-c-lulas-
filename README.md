@@ -46,13 +46,9 @@ Todos os dados (nomes, contagens, laudos, observações e fotos) são armazenado
 
 ## 📸 Demonstração
 
-<p align="center">
-  <!-- Substitua o link abaixo pelas imagens do seu novo app -->
-  <img src="<img width="512" height="512" alt="unnamed (1)" src="https://github.com/user-attachments/assets/773ff7af-a8f3-4d79-96fb-cb50f974fcbb" />
-"Demonstração 1" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="<img width="512" height="512" alt="unnamed (1)" src="https://github.com/user-attachments/assets/d80f5fa9-b73e-480f-9a6e-ceffc02e647e" />"Demonstração 2" />
-</p>
+<img width="512" height="512" alt="unnamed (1)" src="https://github.com/user-attachments/assets/14aae8f4-5302-49de-88b3-b1ad1567ead5" />
+<img width="512" height="512" alt="unnamed" src="https://github.com/user-attachments/assets/72c88bcb-8f01-421f-8bc1-8a6c528a0428" />
+
 
 ---
 
