@@ -67,7 +67,6 @@ Se você tiver dúvidas, sugestões ou precisar de suporte técnico, entre em co
 ---
 
 ## ⚖️ Links Importantes
-
 * [Política de Privacidade](https://matheus33967.github.io/Wbc-contador-de-c-lulas-/privacy)
 * [Termos de Uso](https://matheus33967.github.io/Wbc-contador-de-c-lulas-/termos)
 * [Validação do AdMob (app-ads.txt)](https://matheus33967.github.io/Wbc-contador-de-c-lulas-/app-ads.txt)
