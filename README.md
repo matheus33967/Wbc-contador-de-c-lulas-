@@ -46,8 +46,12 @@ Todos os dados (nomes, contagens, laudos, observações e fotos) são armazenado
 
 ## 📸 Demonstração
 
-<img width="512" height="512" alt="unnamed (1)" src="https://github.com/user-attachments/assets/14aae8f4-5302-49de-88b3-b1ad1567ead5" />
-<img width="512" height="512" alt="unnamed" src="https://github.com/user-attachments/assets/72c88bcb-8f01-421f-8bc1-8a6c528a0428" />
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/7d257fb1-6e59-4e82-9944-f7032d9245c7" width="250" alt="Demonstração 1" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://github.com/user-attachments/assets/b05027e7-bdf5-40ad-bbc1-dda117797598" width="250" alt="Demonstração 2" />
+</p>
+
 
 
 ---
